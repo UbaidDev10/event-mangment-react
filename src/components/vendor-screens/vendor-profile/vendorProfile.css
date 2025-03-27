@@ -1,0 +1,76 @@
+.user-profile-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 80%;
+  margin: auto;
+  margin-top: 24px;
+  padding: 16px;
+  padding-inline: 32px;
+  background-color: rgba(2, 71, 73, 0.5);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.user-profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  padding: 8px;
+}
+
+.user-profile-title {
+  font-size: 2rem;
+  color: rgba(2, 71, 73, 1);
+  font-family: Karla;
+  padding: 0;
+  margin: 0;
+}
+
+.user-profile-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.user-profile-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.detail-item {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(2, 71, 73, 0.1);
+  border-radius: 8px;
+  margin-block: 8px;
+  color: rgba(2, 71, 73, 1);
+  font-family: Karla;
+}
+
+.heading {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  text-align: start;
+  font-family: Karla;
+  font-weight: bold;
+  color: #fff;
+}

@@ -1,0 +1,130 @@
+.add-services-container {
+  max-width: 80%;
+  margin: auto;
+  margin-top: 24px;
+  padding: 16px;
+  padding-inline: 32px;
+  background-color: rgba(2, 71, 73, 0.5);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.add-services-field {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 8px;
+  border: 0;
+  font-family: Karla;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  resize: none;
+  color: rgba(2, 71, 73, 1);
+  font-size: 0.8rem;
+}
+
+.description-field {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  font-family: Karla;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  resize: none;
+  font-size: 0.8rem;
+  color: rgba(2, 71, 73, 1);
+}
+
+.category-field {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  font-family: Karla;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  resize: none;
+  color: rgba(2, 71, 73, 1);
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+}
+
+.image-field {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  font-family: Karla;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  resize: none;
+  color: rgba(2, 71, 73, 0.5);
+  margin-bottom: 5px;
+  text-align: left;
+  font-size: 0.8rem;
+}
+
+.image-field-hidden {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.image-file-upload {
+  font-family: Karla;
+  font-size: 0.8rem;
+}
+
+.selected-categories {
+  font-family: Karla;
+  text-align: start;
+  color: rgba(2, 71, 73, 0.5);
+  font-size: 0.8rem;
+}
+
+.add-services-input-heading {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  text-align: center;
+  font-family: Karla;
+  font-weight: bold;
+  color: #fff;
+}
+
+.category_option {
+  font-size: 1rem;
+  text-align: start;
+  font-family: Karla;
+  color: rgba(2, 71, 73, 0.7);
+  padding-block: 8px;
+}
+
+.category-note {
+  font-size: 0.7rem;
+  text-align: end;
+  font-family: Karla;
+  color: rgba(2, 71, 73, 0.7);
+}
+
+.add-services-footer-container {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+::placeholder {
+  color: rgba(2, 71, 73, 1);
+  font-size: 0.8rem;
+  opacity: 0.5;
+}
+
+.add-services-button {
+  width: 30%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(2, 71, 73, 1);
+  color: #fff;
+  cursor: pointer;
+}

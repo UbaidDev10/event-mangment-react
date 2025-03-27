@@ -1,0 +1,142 @@
+.register-container {
+  width: 100%;
+  height: 85%;
+}
+
+.slider-loading-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+}
+
+.slider-loading-container p {
+  color: #666;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #024749;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  text-align: center;
+  font-family: Karla;
+  font-weight: bold;
+  color: #fff;
+  padding-bottom: 8px;
+}
+
+.register-input-heading {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  text-align: start;
+  font-family: Karla;
+  font-weight: bold;
+  color: #fff;
+}
+
+.register-field {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 8px;
+  border: 0;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-inline: 12%;
+}
+
+.login-input:focus {
+  outline: none;
+}
+
+.login-input:hover {
+  border-color: #007bff;
+}
+
+.login-input:active {
+  border-color: #004085;
+}
+
+.forget-password-div {
+  text-align: center;
+  color: #fff;
+  cursor: pointer;
+}
+
+.reset-password-div {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 15%;
+  gap: 10px;
+}
+
+.register-footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.flip-button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.flip-button:hover {
+  background-color: #0056b3;
+}
+
+.role-container {
+  width: 100%;
+  padding: 16px;
+  display: flex;
+  justify-content: space-around;
+  border: 0;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+}
+
+.role-label {
+  display: flex;
+  align-items: center;
+}
+
+.role-heading {
+  font-size: 1rem;
+  padding-inline: 8px;
+  height: 100%;
+  font-family: Karla;
+  color: #000;
+  font-weight: bold;
+}

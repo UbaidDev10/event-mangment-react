@@ -1,0 +1,132 @@
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 32px;
+}
+
+.service-card {
+  width: 300px;
+  border-radius: 16px;
+  background-color: rgba(2, 71, 73, 0.5);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 24px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-image {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.service-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  padding-block: 8px;
+  font-family: Karla;
+  color: rgba(2, 71, 73, 1);
+}
+
+.service-description {
+  font-size: 0.8rem;
+  color: rgba(2, 71, 73, 0.8);
+  text-align: center;
+  padding: 0;
+  font-family: Karla;
+  padding-bottom: 8px;
+}
+
+.service-heading {
+  font-size: 1.1rem;
+  font-weight: bold;
+  font-family: Karla;
+  text-align: center;
+  color: rgba(2, 71, 73, 1);
+}
+
+.service-price-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: start;
+  color: rgba(2, 71, 73, 0.7);
+  padding-bottom: 8px;
+
+  strong {
+    font-size: 1.1rem;
+    font-weight: bold;
+    font-family: Karla;
+    color: rgba(2, 71, 73, 1);
+  }
+
+  label {
+    font-size: 0.9rem;
+    font-family: Karla;
+    color: rgba(2, 71, 73, 1);
+  }
+}
+
+.service-category-div {
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+  text-align: start;
+  color: rgba(2, 71, 73, 0.7);
+  padding-bottom: 8px;
+
+  strong {
+    display: flex;flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    font-size: 1.1rem;
+    font-weight: bold;
+    font-family: Karla;
+    color: rgba(2, 71, 73, 1);
+  }
+
+  div{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    justify-content: center;
+    align-items: end;
+  }
+}
+
+.category-items {
+  font-size: 0.9rem;
+  font-family: Karla;
+  font-weight: bold;
+  text-align: center;
+  color: rgba(2, 71, 73, 0.7);
+}
+.no-services-message {
+  font-family: Karla;
+  text-align: center;
+  font-size: 18px;
+  color: rgba(2, 71, 73, 0.8);
+  margin-top: 20px;
+}
+
+.slider-loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

@@ -1,0 +1,76 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 80%;
+  margin: auto;
+  margin-top: 24px;
+  padding: 16px;
+  padding-inline: 32px;
+  background-color: rgba(2, 71, 73, 0.5);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.profile-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: rgba(2, 71, 73, 1);
+}
+
+.profile-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Adjusts the ratio of label to input */
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+}
+
+.profile-heading {
+  color: #fff;
+  font-size: 1.3rem;
+  text-align: center;
+  font-family: Karla;
+}
+
+.profile-input {
+  width: 90%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(2, 71, 73, 0.1);
+  border-radius: 8px;
+  margin-block: 8px;
+  color: rgba(2, 71, 73, 1);
+  font-family: Karla;
+}
+
+.profile-button-div {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.profile-button {
+  width: 30%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(2, 71, 73, 1);
+  color: #fff;
+  cursor: pointer;
+}
+
+.profile-button:hover {
+  background-color: rgba(2, 71, 73, 0.3);
+}
+
+.profile-input:focus,
+.profile-input:hover {
+  border-color: rgba(2, 71, 73, 0.5);
+  border-width: 1px;
+}

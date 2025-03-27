@@ -1,0 +1,95 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 16px;
+  background-color: rgba(2, 71, 73, 0.9);
+  font-family: Karla;
+  height: 10vh;
+}
+
+.navbar-btn-div {
+  display: flex;
+  gap: 16px;
+  padding-block: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 3vw;
+  font-weight: bold;
+  font-family: Karla;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-logo:hover {
+  font-size: 3vw;
+  font-weight: bold;
+  font-family: Karla;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-tabs a {
+  color: #fff;
+}
+
+.avatar-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  padding: 2px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: #024749;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  border: 1px solid;
+  z-index: 100;
+
+  label {
+    padding: 10px;
+    text-decoration: none;
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    border-radius: 8px;
+    transition: background 0.3s;
+    cursor: pointer;
+  }
+
+  a {
+    padding: 10px;
+    text-decoration: none;
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    border-radius: 8px;
+    transition: background 0.3s;
+  }
+}
+
+a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+label:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

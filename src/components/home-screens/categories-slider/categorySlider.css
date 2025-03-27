@@ -1,0 +1,58 @@
+/* Scrollable container but hiding scrollbar */
+.category-scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 12px;
+  user-select: none;
+  scroll-behavior: smooth;
+  display: flex;
+  align-items: center;
+}
+
+/* Hide scrollbar for all browsers */
+.category-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.category-scroll-container {
+  -ms-overflow-style: none; /* Hide scrollbar in IE and Edge */
+  scrollbar-width: none; /* Hide scrollbar in Firefox */
+}
+
+/* Flex container for items */
+.category-scroll-inner {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 10px;
+}
+
+/* Category cards */
+.category-card {
+  display: inline-block;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(2, 71, 73, 0.2);;
+  cursor: pointer;
+  padding-inline: 16px;
+  font-family: Karla;
+  font-weight: bold;
+  color: rgba(2, 71, 73, 1);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.category-card:hover {
+  background: rgba(2, 71, 73, 0.6);
+  color: #fff;
+}
+
+.category-card.selected {
+  background: rgba(2, 71, 73, 1);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Active dragging */
+.category-scroll-container:active {
+  cursor: grabbing;
+}
